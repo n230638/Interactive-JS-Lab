@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Canteen Ordering System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="java\script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Yum Junction</h1>
+        <p>Where every bite brings happiness!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#variables">Variables & Scope</a>
+        <a href="#functions">Functions</a>
+        <a href="#events">Events</a>
+        <a href="#triggers">Event Triggers</a>
+        <a href="#popups">Popup Boxes</a>
+        <a href="#menu">Food Menu & Cart</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to Yum Junction</h2>
+            <p>Order your favourite food easily!</p>
+        </section>
+
+        <section id="variables">
+            <h2>JavaScript Variables & Scope</h2>
+        </section>
+
+      <section id="functions">
+    <h2>JavaScript Functions</h2>
+
+    <p>Explore different types of JavaScript functions.</p>
+
+    <button onclick="executeDeclaration()">
+        Function Declaration
+    </button>
+
+    <button onclick="executeExpression()">
+        Function Expression
+    </button>
+
+    <button onclick="executeArrow()">
+        Arrow Function
+    </button>
+
+    <button onclick="executeAnonymous()">
+        Anonymous Function
+    </button>
+
+    <p id="anonymousResult"></p>
+</section>
+
+       <section id="events">
+    <h2>JavaScript Events</h2>
+
+    <h3>1. Mouse Events</h3>
+
+    <button id="mouseBtn">
+        Test Mouse Events
+    </button>
+
+    <p id="mouseResult">Try clicking or moving your mouse over the button.</p>
+
+    <h3>2. Keyboard Events</h3>
+
+    <input type="text" id="keyInput"
+        placeholder="Press any keyboard key">
+
+    <p id="keyResult">Your pressed key will appear here.</p>
+
+    <h3>3. Form Events</h3>
+
+    <form id="eventForm">
+
+        <input type="text" id="customerName"
+            placeholder="Enter your name" required>
+
+        <button type="submit">Submit Form</button>
+
+    </form>
+
+    <p id="formResult"></p>
+</section>
+
+    <section id="triggers">
+    <h2>JavaScript Event Triggers</h2>
+
+    <h3>1. Inline Event Handling</h3>
+    <button onclick="showInlineMessage()">
+        Inline Event
+    </button>
+
+    <h3>2. DOM Event Property</h3>
+    <button id="domEventBtn">
+        DOM Event Property
+    </button>
+
+    <h3>3. addEventListener()</h3>
+    <button id="listenerBtn">
+        Add Event Listener
+    </button>
+
+    <h3>4. removeEventListener()</h3>
+    <button id="removeListenerBtn">
+        Remove Event Listener
+    </button>
+
+    <h3>5. Programmatically Triggering Events</h3>
+
+    <button id="cartBtn">
+        Add Item to Cart
+    </button>
+
+    <button id="autoAddBtn">
+        Auto Add to Cart
+    </button>
+
+    <button id="triggerBtn">
+        Trigger Event
+    </button>
+
+    <h3>6. Custom Events</h3>
+
+    <button id="customEventBtn">
+        Generate Custom Event
+    </button>
+
+    <p id="triggerResult">
+        Event results will appear here.
+    </p>
+
+    <div id="cartDemo"></div>
+</section>
+
+       <section id="popups">
+    <h2>JavaScript Popup Boxes</h2>
+
+    <h3>1. Alert Box</h3>
+    <button onclick="showAlert()">Alert Box</button>
+
+    <h3>2. Confirm Box</h3>
+    <button onclick="confirmOrder()">Confirm Order</button>
+
+    <h3>3. Prompt Box</h3>
+    <button onclick="getCustomerName()">Enter Customer Name</button>
+
+    <p id="popupResult">Popup results will appear here.</p>
+</section>
+
+       <section id="menu">
+    <h2>Yum Junction - Food Menu</h2>
+    <p>Select your favourite food and add it to your cart!</p>
+
+  <div class="menu-container">
+
+    <!-- 1. Veg Fried Rice -->
+    <div class="menu-item">
+        <h3>Veg Fried Rice</h3>
+        <img src="images/veg-fried-rice.jpg.jpeg"
+             alt="Veg Fried Rice">
+        <p>Price: ₹80</p>
+        <button onclick="addToCart('Veg Fried Rice', 80)">
+            Add to Cart
+        </button>
+    </div>
+
+    <!-- 2. Chicken Biryani -->
+    <div class="menu-item">
+        <h3>Chicken Biryani</h3>
+        <img src="images/chicken-biryani.jpg.jpeg"
+             alt="Chicken Biryani">
+        <p>Price: ₹150</p>
+        <button onclick="addToCart('Chicken Biryani', 150)">
+            Add to Cart
+        </button>
+    </div>
+
+    <!-- 3. Masala Dosa -->
+    <div class="menu-item">
+        <h3>Masala Dosa</h3>
+        <img src="images/masala-dosa.jpg.jpeg"
+             alt="Masala Dosa">
+        <p>Price: ₹60</p>
+        <button onclick="addToCart('Masala Dosa', 60)">
+            Add to Cart
+        </button>
+    </div>
+
+    <!-- 4. Sandwich -->
+    <div class="menu-item">
+        <h3>Sandwich</h3>
+        <img src="images/sandwich.jpg.jpeg"
+             alt="Sandwich">
+        <p>Price: ₹50</p>
+        <button onclick="addToCart('Sandwich', 50)">
+            Add to Cart
+        </button>
+    </div>
+
+    <!-- 5. Fresh Juice -->
+    <div class="menu-item">
+        <h3>Fresh Juice</h3>
+        <img src="images/fresh-juice.jpg.jpeg"
+             alt="Fresh Juice">
+        <p>Price: ₹40</p>
+        <button onclick="addToCart('Fresh Juice', 40)">
+            Add to Cart
+        </button>
+    </div>
+
+</div>
+
+    <h2>Shopping Cart</h2>
+    <div id="cartItems">
+        <p>Your cart is empty.</p>
+    </div>
+
+   <h3 id="cartTotal">Total: ₹0</h3>
+
+<h3 id="gstAmount">GST (5%): ₹0</h3>
+
+<h3 id="discountAmount">Discount (10%): ₹0</h3>
+
+<h2 id="finalBill">Final Bill: ₹0</h2>
+<button onclick="placeOrder()">Place Order</button>
+
+<p id="orderResult"></p>
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Yum Junction | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

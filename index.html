@@ -4,7 +4,10 @@
     <title>Campus Canteen Ordering System</title>
 
     <link rel="stylesheet" href="css/style.css">
-    <script src="java\script.js" defer></script>
+    <script src="https://unpkg.com/typewriter-effect@2.21.0/dist/core.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="java/script.js" defer></script>
 </head>
 
 <body>
@@ -27,8 +30,9 @@
     <main>
 
         <section id="home">
+            <div id="particles-js"></div>
             <h2>Welcome to Yum Junction</h2>
-            <p>Order your favourite food easily!</p>
+            <p id="typingText"></p>
         </section>
 
         <section id="variables">
@@ -163,7 +167,7 @@
   <div class="menu-container">
 
     <!-- 1. Veg Fried Rice -->
-    <div class="menu-item">
+    <div class="menu-item" data-tilt>
         <h3>Veg Fried Rice</h3>
         <img src="images/veg-fried-rice.jpg.jpeg"
              alt="Veg Fried Rice">
@@ -174,7 +178,7 @@
     </div>
 
     <!-- 2. Chicken Biryani -->
-    <div class="menu-item">
+    <div class="menu-item" data-tilt>
         <h3>Chicken Biryani</h3>
         <img src="images/chicken-biryani.jpg.jpeg"
              alt="Chicken Biryani">
@@ -185,7 +189,7 @@
     </div>
 
     <!-- 3. Masala Dosa -->
-    <div class="menu-item">
+    <div class="menu-item" data-tilt>
         <h3>Masala Dosa</h3>
         <img src="images/masala-dosa.jpg.jpeg"
              alt="Masala Dosa">
@@ -196,7 +200,7 @@
     </div>
 
     <!-- 4. Sandwich -->
-    <div class="menu-item">
+    <div class="menu-item" data-tilt>
         <h3>Sandwich</h3>
         <img src="images/sandwich.jpg.jpeg"
              alt="Sandwich">
@@ -207,7 +211,7 @@
     </div>
 
     <!-- 5. Fresh Juice -->
-    <div class="menu-item">
+    <div class="menu-item" data-tilt>
         <h3>Fresh Juice</h3>
         <img src="images/fresh-juice.jpg.jpeg"
              alt="Fresh Juice">

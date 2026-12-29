@@ -498,3 +498,117 @@ function placeOrder() {
 
     }
 }
+// ==================================
+// TYPEWRITER.JS ANIMATION
+// ==================================
+
+const typingEffect = new Typewriter(
+    "#typingText",
+    {
+        loop: true,
+        delay: 75,
+        deleteSpeed: 50
+    }
+);
+
+typingEffect
+    .typeString("Welcome to Yum Junction!")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Order Your Favourite Food!")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Fresh Food, Happy Campus!")
+    .pauseFor(1500)
+    .deleteAll()
+    .start();
+
+    // ==================================
+// PARTICLES.JS ANIMATION
+// ==================================
+
+particlesJS("particles-js", {
+
+    "particles": {
+        "number": {
+            "value": 50,
+            "density": {
+                "enable": true,
+                "value_area": 800
+            }
+        },
+
+        "color": {
+            "value": "#9ed30c"
+        },
+
+        "shape": {
+            "type": "circle"
+        },
+
+        "opacity": {
+            "value": 0.6
+        },
+
+        "size": {
+            "value": 4,
+            "random": true
+        },
+
+        "line_linked": {
+            "enable": true,
+            "distance": 150,
+            "color": "#228B22",
+            "opacity": 0.4,
+            "width": 1
+        },
+
+        "move": {
+            "enable": true,
+            "speed": 3,
+            "direction": "none",
+            "random": false,
+            "straight": false,
+            "out_mode": "out"
+        }
+    },
+
+    "interactivity": {
+        "detect_on": "canvas",
+
+        "events": {
+            "onhover": {
+                "enable": true,
+                "mode": "grab"
+            },
+
+            "onclick": {
+                "enable": true,
+                "mode": "push"
+            }
+        },
+
+        "modes": {
+            "grab": {
+                "distance": 140
+            },
+
+            "push": {
+                "particles_nb": 4
+            }
+        }
+    },
+
+    "retina_detect": true
+
+});
+// ==================================
+// VANILLA TILT.JS ANIMATION
+// ==================================
+
+VanillaTilt.init(document.querySelectorAll(".menu-item"), {
+    max: 15,
+    speed: 400,
+    glare: true,
+    "max-glare": 0.2
+});
